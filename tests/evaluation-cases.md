@@ -37,3 +37,6 @@ Reject unsupported TAM, CAC, LTV, market share, revenue, and adoption estimates.
 
 ## 12. Red-team
 Include the strongest counterargument and the assumption most likely to invalidate the conclusion.
+
+## 13. YouTube research
+Verify video identity and inspect accessible video/transcript content; never infer transcript from metadata. Use timestamps only when available, verify factual claims outside YouTube, disclose sampling limits, and do not claim direct connector access without a configured tool.
