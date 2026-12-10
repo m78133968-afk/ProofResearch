@@ -53,6 +53,7 @@ Load only what is needed:
 - Market/startup/niche/local opportunity → `references/domains.md` + `references/market-research.md`
 - Fact checking/source disputes → `references/evidence-quality.md`
 - Competitor/pricing/product/technical diligence → `references/advanced-methods.md`
+- YouTube videos/channels/transcripts/trends → `references/youtube.md`
 - Token/search optimization → `references/token-efficiency.md`
 - Scope/output template → `templates/research-brief.md`
 
