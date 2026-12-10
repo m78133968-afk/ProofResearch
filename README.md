@@ -1,37 +1,40 @@
 # ProofResearch
 
-**A rigorous research skill for AI assistants.** Turns broad questions into structured investigations with traceable evidence, source verification, uncertainty tracking, and decision-ready reports.
+**Compact, evidence-first research skill for AI assistants.** Routes each task to the smallest useful workflow, verifies important claims, exposes uncertainty, and produces decision-ready answers without wasting context.
 
-## What it does
+## Capabilities
+- Fast fact checks and source verification
+- Startup, niche, and market discovery
+- Competitor, product, pricing, and growth analysis
+- Local opportunity research
+- Technical feasibility and due diligence
+- Evidence grading, contradiction handling, and decision briefs
+- Token-aware search and progressive loading of specialist modules
 
-- Scopes the user's actual question and decision.
-- Breaks complex topics into answerable subquestions.
-- Prioritizes primary sources and independent corroboration.
-- Checks dates, methodology, incentives, and claim-to-source fit.
-- Surfaces contradictions, assumptions, and missing evidence.
-- Produces concise conclusions with practical next steps.
+## Design
+The root `SKILL.md` is a compact router. Detailed playbooks live in `references/` and should be loaded only when relevant. This keeps routine tasks light while preserving depth for difficult research.
 
-## Install
+## Install and compatibility
+This follows the open Agent Skills folder convention. Keep the folder and `SKILL.md` at the skill root. Install using the skill import mechanism supported by the target assistant.
 
-This repository follows the open Agent Skills folder convention.
+- **Claude**: use the supported Skills upload/install flow or the relevant Claude Code skills directory.
+- **ChatGPT / other assistants**: use the platform's supported skill or instruction import mechanism.
+- Tool access is host-dependent. This skill does not itself connect accounts, enable web search, or grant access to Claude/ChatGPT APIs.
 
-1. Copy the `ProofResearch/` folder into the skills directory supported by your assistant.
-2. Ensure `SKILL.md` remains at the root of the skill folder.
-3. Enable or load the skill in your assistant's skill configuration.
-4. Ask for a source-backed investigation, comparison, fact check, or market study.
-
-Exact installation steps depend on the assistant and its current Skills support.
+Exact steps vary by product and version; consult current platform documentation.
 
 ## Structure
-
 ```text
 ProofResearch/
 ├── SKILL.md
 ├── README.md
 ├── references/
+│   ├── advanced-methods.md
+│   ├── domains.md
 │   ├── evidence-quality.md
 │   ├── market-research.md
-│   └── source-checklist.md
+│   ├── source-checklist.md
+│   └── token-efficiency.md
 ├── templates/
 │   └── research-brief.md
 ├── examples/
@@ -40,18 +43,8 @@ ProofResearch/
     └── evaluation-cases.md
 ```
 
-## Design goals
-
-1. Evidence over confident-sounding prose.
-2. Primary sources before commentary.
-3. Explicit confidence and uncertainty.
-4. No invented citations or statistics.
-5. Useful output without unnecessary clarification.
-
 ## Limitations
-
-ProofResearch is a workflow skill, not a guarantee of truth. Its quality depends on the assistant's available search tools, source access, and the quality of public evidence. High-stakes legal, medical, financial, or safety decisions require appropriate qualified review.
+A workflow improves rigor; it cannot guarantee truth. Results depend on available tools, source access, and evidence quality. High-stakes legal, medical, financial, and safety decisions may require qualified review.
 
 ## License
-
 MIT. See [LICENSE](LICENSE).
