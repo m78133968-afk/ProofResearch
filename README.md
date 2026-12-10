@@ -7,6 +7,7 @@
 - Startup, niche, and market discovery
 - Competitor, product, pricing, and growth analysis
 - Local opportunity research
+- YouTube video, channel, transcript, and trend research (when a connector/API is configured)
 - Technical feasibility and due diligence
 - Evidence grading, contradiction handling, and decision briefs
 - Token-aware search and progressive loading of specialist modules
